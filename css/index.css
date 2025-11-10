@@ -1,0 +1,169 @@
+.image-with-icon {
+  position: relative;
+  text-align: center;
+}
+
+.cover {
+  width: 100%;
+  height: auto;
+}
+
+.icon-container {
+  position: absolute;
+  top: 20%;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  color: #333;
+}
+
+.button {
+  margin-top: 20px;
+}
+
+.button button {
+  margin: 0 10px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 25px;
+  background-color: #26bba4;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.button .mac {
+  background-color: #6173ff;
+}
+
+.content-section {
+  text-align: center;
+  margin: 80px auto;
+  max-width: 900px;
+}
+
+.features {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 80px;
+  margin-top: 60px;
+}
+
+.features img {
+  width: 500px;
+  height: 350px;
+}
+
+.feature-texts {
+  
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  max-width: 350px;
+  text-align: left;
+}
+
+.feature h4 {
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.feature p {
+  color: gray;
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.access{
+  font-size: 40px;
+}
+.container-icons {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.icon-item {
+  text-align: center;
+}
+
+.icon1, .icon2 {
+  width: 50px;
+  height: 50px;
+}
+
+h6 {
+  margin-top: 10px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+p {
+  font-size: 16px;
+  color: gray;
+  margin-top: 5px;
+}
+
+.icons-end {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  margin: 50px auto;
+  max-width: 1000px;
+}
+
+.icons-end img {
+  width: 120px; 
+  height: auto;
+  filter: grayscale(100%); 
+  opacity: 0.7;
+  transition: all 0.3s ease;
+}
+
+.footer {
+  width: 100%;                 
+  background-color: #f8f9fb;   
+  padding: 40px 0;             
+}
+
+
+.footer-container {
+  max-width: 1440px;           
+  margin: 0 auto;              
+  padding: 0 40px;             
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.footer-logo img {
+  width: 50px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 60px;
+  text-align: left;
+}
+
+.footer-links a {
+  display: block;
+  color: #555;
+  text-decoration: none;
+  margin-bottom: 8px;
+  font-size: 15px;
+  transition: color 0.2s ease;
+}
+
+
+
+.footer-socials {
+  display: flex;
+  
+}
+
+
